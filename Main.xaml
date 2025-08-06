@@ -1,0 +1,420 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:isactr="http://schemas.uipath.com/workflow/integration-service-activities/isactr" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:uast="clr-namespace:UiPath.Activities.System.Text;assembly=UiPath.System.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uiascb="clr-namespace:UiPath.IntegrationService.Activities.SWEntities.C2962E26D93_v2_sub_generateChatCompletion_Create.Bundle;assembly=C2962E26D93_v2_sub_g.MyeoD4fxYuP1cZr9w2zsA5t3" xmlns:upap="clr-namespace:UiPath.PDF.Activities.PDF;assembly=UiPath.PDF.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.PDF</x:String>
+      <x:String>UiPath.PDF.Activities.PDF</x:String>
+      <x:String>UiPath.PDF.Activities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Activities.System.Text</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models.FilterBuilder</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Helpers.TypeDetailsCustomization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Activities</x:String>
+      <x:String>UiPath.Platform.Activities</x:String>
+      <x:String>UiPath.IntegrationService.Activities.SWEntities.C2962E26D93_v2_sub_generateChatCompletion_Create.Bundle</x:String>
+      <x:String>UiPath.Vision.OCR</x:String>
+      <x:String>UiPath.OCR.Contracts</x:String>
+      <x:String>UiPath.OCR.Contracts.Activities</x:String>
+      <x:String>UiPath.Core.Activities.OCR.Engines</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.PDF</AssemblyReference>
+      <AssemblyReference>UiPath.PDF.Activities</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
+      <AssemblyReference>UiPath.IntegrationService.Activities.Runtime</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>C2962E26D93_v2_sub_g.MyeoD4fxYuP1cZr9w2zsA5t3</AssemblyReference>
+      <AssemblyReference>UiPath.Vision.Core</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Core</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Contracts</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1199.6000000000001,4986.4" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:Int32" Name="pageCount" />
+      <Variable x:TypeArguments="x:Int32" Name="intCount" />
+      <Variable x:TypeArguments="x:String" Name="intText" />
+      <Variable x:TypeArguments="x:String" Name="totalAmount" />
+      <Variable x:TypeArguments="x:String" Name="strRegexText" />
+      <Variable x:TypeArguments="x:String" Name="strGenAiText" />
+      <Variable x:TypeArguments="x:String" Name="OcrText" />
+      <Variable x:TypeArguments="scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))" Name="ExtractedText" />
+      <Variable x:TypeArguments="scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))" Name="TextOcr" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="537.6,276.8" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="449.6,166.4" sap2010:WorkflowViewState.IdRef="Sequence_2">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <upap:ExtractImagesFromPDF DisplayName="Extract Images From PDF" FileName="C:\Users\Sneha\Downloads\eprospectus2018.pdf" sap:VirtualizedContainerService.HintSize="416,106.4" sap2010:WorkflowViewState.IdRef="ExtractImagesFromPDF_1" OutputFolderName="Images" />
+        </Sequence>
+      </ui:CommentOut.Body>
+    </ui:CommentOut>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="537.6,330.4" sap2010:WorkflowViewState.IdRef="CommentOut_3">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="449.6,220" sap2010:WorkflowViewState.IdRef="Sequence_4">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <upap:ExportPDFPageAsImage DisplayName="Export PDF Page As Image" FileName="C:\Users\Sneha\Downloads\eprospectus2018.pdf" sap:VirtualizedContainerService.HintSize="416,160" sap2010:WorkflowViewState.IdRef="ExportPDFPageAsImage_2" ImageDpi="150" OutputFileName="REC-CSE.pdf" PageNumber="[&quot;28-30&quot;]" />
+        </Sequence>
+      </ui:CommentOut.Body>
+    </ui:CommentOut>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="537.6,330.4" sap2010:WorkflowViewState.IdRef="CommentOut_8">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="449.6,220" sap2010:WorkflowViewState.IdRef="Sequence_10">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <upap:ExtractPDFPageRange DisplayName="Extract PDF Page Range" FileName="C:\Users\Sneha\Downloads\eprospectus2018.pdf" sap:VirtualizedContainerService.HintSize="416,160" sap2010:WorkflowViewState.IdRef="ExtractPDFPageRange_4" OutputFileName="REC-CSE.pdf" Range="28-30" />
+        </Sequence>
+      </ui:CommentOut.Body>
+    </ui:CommentOut>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="537.6,276.8" sap2010:WorkflowViewState.IdRef="CommentOut_9">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="449.6,166.4" sap2010:WorkflowViewState.IdRef="Sequence_12">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <upap:GetPDFPageCount DisplayName="Get PDF Page Count" FileName="C:\Users\Sneha\Downloads\eprospectus2018.pdf" sap:VirtualizedContainerService.HintSize="416,106.4" sap2010:WorkflowViewState.IdRef="GetPDFPageCount_2" PageCount="[pageCount]" />
+        </Sequence>
+      </ui:CommentOut.Body>
+    </ui:CommentOut>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="537.6,275.2" sap2010:WorkflowViewState.IdRef="CommentOut_10">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="467.2,164.8" sap2010:WorkflowViewState.IdRef="Sequence_13">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <Assign sap:VirtualizedContainerService.HintSize="433.6,104.8" sap2010:WorkflowViewState.IdRef="Assign_1">
+            <Assign.To>
+              <OutArgument x:TypeArguments="x:Int32">[intCount]</OutArgument>
+            </Assign.To>
+            <Assign.Value>
+              <InArgument x:TypeArguments="x:Int32">1</InArgument>
+            </Assign.Value>
+          </Assign>
+        </Sequence>
+      </ui:CommentOut.Body>
+    </ui:CommentOut>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="537.6,625.6" sap2010:WorkflowViewState.IdRef="CommentOut_11">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="502.4,515.2" sap2010:WorkflowViewState.IdRef="Sequence_14">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:InterruptibleWhile CurrentIndex="{x:Null}" DisplayName="While" sap:VirtualizedContainerService.HintSize="468.8,455.2" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_2">
+            <ui:InterruptibleWhile.Body>
+              <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="467.2,333.6" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <upap:ExtractPDFPageRange DisplayName="Extract PDF Page Range" FileName="C:\Users\Sneha\Downloads\eprospectus2018.pdf" sap:VirtualizedContainerService.HintSize="433.6,168.8" sap2010:WorkflowViewState.IdRef="ExtractPDFPageRange_2" OutputFileName="[&quot;REC-&quot;+intCount.ToString+&quot;.pdf&quot;]" Range="[intCount.ToString() + &quot;-&quot; + (intCount + 2).ToString()]" />
+                <Assign sap:VirtualizedContainerService.HintSize="433.6,104.8" sap2010:WorkflowViewState.IdRef="Assign_2">
+                  <Assign.To>
+                    <OutArgument x:TypeArguments="x:Int32">[intCount]</OutArgument>
+                  </Assign.To>
+                  <Assign.Value>
+                    <InArgument x:TypeArguments="x:Int32">[intCount+3]</InArgument>
+                  </Assign.Value>
+                </Assign>
+              </Sequence>
+            </ui:InterruptibleWhile.Body>
+            <ui:InterruptibleWhile.Condition>
+              <VisualBasicValue x:TypeArguments="x:Boolean" DisplayName="Visual basic value" ExpressionText="intCount &lt;=pageCount" sap2010:WorkflowViewState.IdRef="VisualBasicValue`1_1" />
+            </ui:InterruptibleWhile.Condition>
+          </ui:InterruptibleWhile>
+        </Sequence>
+      </ui:CommentOut.Body>
+    </ui:CommentOut>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="537.6,276.8" sap2010:WorkflowViewState.IdRef="CommentOut_12">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="449.6,166.4" sap2010:WorkflowViewState.IdRef="Sequence_15">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <upap:JoinPDF DisplayName="Join PDF Files" FileList="[Directory.GetFiles(&quot;Project&quot;)]" sap:VirtualizedContainerService.HintSize="416,106.4" sap2010:WorkflowViewState.IdRef="JoinPDF_2" OutputFileName="Joined.pdf" />
+        </Sequence>
+      </ui:CommentOut.Body>
+    </ui:CommentOut>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="537.6,330.4" sap2010:WorkflowViewState.IdRef="CommentOut_13">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="449.6,220" sap2010:WorkflowViewState.IdRef="Sequence_16">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <upap:ManagePDFPassword DisplayName="Manage PDF Password" FileName="C:\Users\Sneha\Downloads\eprospectus2018.pdf" sap:VirtualizedContainerService.HintSize="416,160" sap2010:WorkflowViewState.IdRef="ManagePDFPassword_1" NewOwnerPassword="deepi123" NewUserPassword="deepi12" OutputFileName="pdf-password.pdf" />
+        </Sequence>
+      </ui:CommentOut.Body>
+    </ui:CommentOut>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="537.6,276.8" sap2010:WorkflowViewState.IdRef="CommentOut_20">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="449.6,166.4" sap2010:WorkflowViewState.IdRef="Sequence_23">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:ReadPDFText PreserveFormatting="{x:Null}" DisplayName="Read PDF Text" FileName="C:\Users\Sneha\Downloads\Invoice 2.pdf" sap:VirtualizedContainerService.HintSize="416,106.4" sap2010:WorkflowViewState.IdRef="ReadPDFText_1" Range="All" Text="[intText]" />
+        </Sequence>
+      </ui:CommentOut.Body>
+    </ui:CommentOut>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="537.6,490.4" sap2010:WorkflowViewState.IdRef="CommentOut_19">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="449.6,380" sap2010:WorkflowViewState.IdRef="Sequence_22">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <uast:ExtractText FirstMatch="{x:Null}" Results="{x:Null}" DisplayName="Extract Text" EndingText="Payments" ExtractBaseURLOnly="False" ExtractOptions="BetweenStrings" sap:VirtualizedContainerService.HintSize="416,320" sap2010:WorkflowViewState.IdRef="ExtractText_1" IgnoreDuplicates="False" MatchCase="False" Result="[totalAmount]" Source="[intText]" StartingText="Ground Total" />
+        </Sequence>
+      </ui:CommentOut.Body>
+    </ui:CommentOut>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="537.6,253.6" sap2010:WorkflowViewState.IdRef="CommentOut_18">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="449.6,143.2" sap2010:WorkflowViewState.IdRef="Sequence_21">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:Matches BuilderPattern="&quot;\$\d+\.\d{2}&quot;" DisplayName="Find Matching Patterns" FirstMatch="[strRegexText]" sap:VirtualizedContainerService.HintSize="416,83.2" sap2010:WorkflowViewState.IdRef="Matches_2" Input="[intText]" IsBuilderTabModified="True" Model="[{&quot;Index&quot;:0,&quot;OperationID&quot;:&quot;ADV&quot;,&quot;OperationName&quot;:&quot;Advanced&quot;,&quot;OperationValue&quot;:&quot;\&quot;\\$\\d+\\.\\d{2}\&quot;&quot;,&quot;QuantifierFirstValue&quot;:&quot;1&quot;,&quot;QuantifierID&quot;:&quot;EXT&quot;,&quot;QuantifierName&quot;:&quot;Exactly&quot;,&quot;QuantifierSecondValue&quot;:null}]" Pattern="&quot;\$\d+\.\d{2}&quot;" RegexOption="IgnoreCase, Compiled" />
+        </Sequence>
+      </ui:CommentOut.Body>
+    </ui:CommentOut>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="537.6,585.6" sap2010:WorkflowViewState.IdRef="CommentOut_21">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="449.6,475.2" sap2010:WorkflowViewState.IdRef="Sequence_24">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <isactr:ConnectorActivity Configuration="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" ConnectionId="09386771-59f7-49d2-8905-772962e26d93" DisplayName="Connector activity" sap:VirtualizedContainerService.HintSize="416,415.2" sap2010:WorkflowViewState.IdRef="ConnectorActivity_1" UiPathActivityTypeId="aba52a00-4c05-318d-8f99-5ad924b2f277">
+            <isactr:ConnectorActivity.FieldObjects>
+              <isactr:FieldObject Name="modelName" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <InArgument x:TypeArguments="x:String">gpt-4o-2024-11-20</InArgument>
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="prompt" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <InArgument x:TypeArguments="x:String">["From"+ intText +"Extract the Ground Total"]</InArgument>
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="isPIIEnabled" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="isFilterPIIEnabled" Type="FieldArgument" />
+              <isactr:FieldObject Name="languageCode" Type="FieldArgument" />
+              <isactr:FieldObject Name="piiEntityCategories_array" Type="FieldArgument" />
+              <isactr:FieldObject Name="confidenceThreshold" Type="FieldArgument" />
+              <isactr:FieldObject Name="topK" Type="FieldArgument" />
+              <isactr:FieldObject Name="contextGrounding" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <InArgument x:TypeArguments="x:String">None</InArgument>
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="_file" Type="FieldArgument" />
+              <isactr:FieldObject Name="folderKey" Type="FieldArgument" />
+              <isactr:FieldObject Name="topP" Type="FieldArgument" />
+              <isactr:FieldObject Name="indexID" Type="FieldArgument" />
+              <isactr:FieldObject Name="numberOfResults" Type="FieldArgument" />
+              <isactr:FieldObject Name="top_p" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="instruction" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <InArgument x:TypeArguments="x:String">You are a helpful assistant</InArgument>
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="max_tokens" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <InArgument x:TypeArguments="x:Int64" />
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="temperature" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <InArgument x:TypeArguments="x:Double">0</InArgument>
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="frequency_penalty" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="presence_penalty" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="n" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="_stop" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <InArgument x:TypeArguments="x:String" />
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="out_text" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <OutArgument x:TypeArguments="x:String">[strGenAiText]</OutArgument>
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="out_maskedText" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <OutArgument x:TypeArguments="x:String" />
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="Jit_v2_sub_generateChatCompletion" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <OutArgument x:TypeArguments="uiascb:v2_sub_generateChatCompletion_Create" />
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="out_contextGroundingCitationsString" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <OutArgument x:TypeArguments="x:String" />
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+            </isactr:ConnectorActivity.FieldObjects>
+          </isactr:ConnectorActivity>
+        </Sequence>
+      </ui:CommentOut.Body>
+    </ui:CommentOut>
+    <ui:ReadPDFWithOCR DegreeOfParallelism="-1" DisplayName="Read PDF With OCR" FileName="C:\Users\Sneha\Downloads\Invoice 1.pdf" sap:VirtualizedContainerService.HintSize="537.6,189.6" sap2010:WorkflowViewState.IdRef="ReadPDFWithOCR_1" ImageDpi="150" Range="All" Text="[OcrText]">
+      <ui:ReadPDFWithOCR.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+          <ui:GoogleOCR AllowedCharacters="{x:Null}" DeniedCharacters="{x:Null}" FilterRegion="{x:Null}" Invert="{x:Null}" Language="{x:Null}" Output="{x:Null}" PredictionId="{x:Null}" Profile="{x:Null}" Scale="{x:Null}" Text="{x:Null}" ComputeSkewAngle="False" DisplayName="Tesseract OCR" ExtractWords="False" sap:VirtualizedContainerService.HintSize="300,24.8" sap2010:WorkflowViewState.IdRef="GoogleOCR_2" Image="[Image]" NoopExecution="False" Result="[TextOcr]" />
+        </ActivityFunc>
+      </ui:ReadPDFWithOCR.OCREngine>
+    </ui:ReadPDFWithOCR>
+    <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="537.6,117.6" sap2010:WorkflowViewState.IdRef="MessageBox_4" Text="[TextOcr]" />
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="537.6,327.2" sap2010:WorkflowViewState.IdRef="CommentOut_17">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="449.6,225.6" sap2010:WorkflowViewState.IdRef="Sequence_20">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,165.6" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[strRegexText]" />
+        </Sequence>
+      </ui:CommentOut.Body>
+    </ui:CommentOut>
+  </Sequence>
+</Activity>
